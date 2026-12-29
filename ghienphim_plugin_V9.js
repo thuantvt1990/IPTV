@@ -10,7 +10,7 @@ function getManifest() {
     return JSON.stringify({
         "id": "ghienphim",
         "name": "GhienPhim",
-        "version": "8.2.0",
+        "version": "1.2.0",
         "baseUrl": "https://ghienphimz.lat",
         "iconUrl": "https://ghienphimz.lat/client_assets/images/favicon.png",
         "isEnabled": true,
