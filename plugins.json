@@ -21,6 +21,20 @@
             "version": "1.0.0",
             "scriptUrl": "https://raw.githubusercontent.com/thuantvt1990/IPTV/refs/heads/main/Duavnplugin_plugin V2.js",
             "iconUrl": ""
+        },
+        {
+            "id": "hieugaphim",
+            "name": "HieuGaPhim",
+            "version": "1.0.0",
+            "scriptUrl": "https://raw.githubusercontent.com/thuantvt1990/IPTV/refs/heads/main/hieugaphim_plugin_V1.js",
+            "iconUrl": "https://hieugaphim.fun/favicon.ico"
+        },
+        {
+            "id": "hh3dee",
+            "name": "HH3D EE",
+            "version": "2.27.0",
+            "scriptUrl": "https://raw.githubusercontent.com/thuantvt1990/IPTV/refs/heads/main/hh3dee_plugin_V27.js",
+            "iconUrl": "https://raw.githubusercontent.com/youngbi/repo/main/plugins/hh3d.ico"
         }
     ]
 }
