@@ -1276,7 +1276,8 @@ var PLAYER_JS = `(function boot() {
             '.jw-controlbar .jw-slider-time{visibility:hidden!important}' +
             '.hh3d-btn svg,.hh3d-btn svg *{pointer-events:none!important}' +
             '#hh3d-ctrl,#hh3d-ctrl *,#hh3d-resume,#hh3d-resume *{box-sizing:border-box!important}' +
-            '.hh3d-bar .hh3d-btn{width:36px!important;height:36px!important;min-width:0!important;padding:9px!important;margin:0!important}' +
+            '.hh3d-bar{flex-wrap:wrap!important}' +
+            '.hh3d-bar .hh3d-btn{width:54px!important;height:54px!important;min-width:0!important;flex:0 0 54px!important;padding:13px!important;margin:0!important}' +
             '.hh3d-focus{outline:3px solid #ffd54a!important;outline-offset:1px;border-radius:8px;box-shadow:0 0 0 3px #000}';
         (document.head || document.documentElement).appendChild(fit);
 
