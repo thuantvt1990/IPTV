@@ -11,7 +11,7 @@
         {
             "id": "ghienphim",
             "name": "GhienPhim",
-            "version": "1.0.0",
+            "version": "1.2.0",
             "scriptUrl": "https://raw.githubusercontent.com/thuantvt1990/IPTV/refs/heads/main/ghienphim_plugin_V9.js",
             "iconUrl": "https://ghienphimz.lat/client_assets/images/favicon.png"
         }
