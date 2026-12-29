@@ -14,6 +14,13 @@
             "version": "8.2.0",
             "scriptUrl": "https://raw.githubusercontent.com/thuantvt1990/IPTV/refs/heads/main/ghienphim_plugin_V9.js",
             "iconUrl": "https://https://ghienphimz.lat/client_assets/images/favicon.png"
+        },
+        {
+            "id": "Duavnplugin",
+            "name": "Duavn Plugin",
+            "version": "1.0.0",
+            "scriptUrl": "https://raw.githubusercontent.com/thuantvt1990/IPTV/refs/heads/main/Duavnplugin_plugin V2.js",
+            "iconUrl": ""
         }
     ]
 }
