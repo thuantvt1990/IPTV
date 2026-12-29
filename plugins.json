@@ -9,11 +9,11 @@
             "iconUrl": "https://hhpanda.st/favicon.ico"
         },
         {
-            "id": "ghienphim",
-            "name": "GhienPhim",
-            "version": "8.2.0",
-            "scriptUrl": "https://raw.githubusercontent.com/thuantvt1990/IPTV/refs/heads/main/ghienphim_plugin_V9.js",
-            "iconUrl": "https://https://ghienphimz.lat/client_assets/images/favicon.png"
+            "id": "Phim4k",
+            "name": "Phim4k",
+            "version": "1.0.0",
+            "scriptUrl": "https://raw.githubusercontent.com/thuantvt1990/IPTV/refs/heads/main/Phim4k_plugin.js",
+            "iconUrl": ""
         },
         {
             "id": "Duavnplugin",
