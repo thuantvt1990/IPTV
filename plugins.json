@@ -10,3 +10,15 @@
         }
     ]
 }
+{
+    "version": 1,
+    "plugins": [
+        {
+            "id": "ghienphim",
+            "name": "GhienPhim",
+            "version": "8.2.0",
+            "scriptUrl": "https://raw.githubusercontent.com/thuantvt1990/IPTV/refs/heads/main/hhpanda_plugin_V10.js",
+            "iconUrl": "https://ghienphimz.lat/client_assets/images/favicon.png"
+        }
+    ]
+}
