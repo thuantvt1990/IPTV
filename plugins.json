@@ -2,11 +2,11 @@
     "version": 1,
     "plugins": [
         {
-            "id": "hoathinh3d",
-            "name": "Hoathinh3D",
-            "version": "1.0.0",
-            "scriptUrl": "https://raw.githubusercontent.com/thuantvt1990/IPTV/refs/heads/main/hoathinh3d_plugin.js",
-            "iconUrl": "https://raw.githubusercontent.com/youngbi/repo/main/ophim.ico"
+            "id": "hhpanda",
+            "name": "HHpanda",
+            "version": "1.8.0",
+            "scriptUrl": "https://raw.githubusercontent.com/thuantvt1990/IPTV/refs/heads/main/hhpanda_plugin_V10",
+            "iconUrl": "https://hhpanda.st/favicon.ico"
         }
     ]
 }
