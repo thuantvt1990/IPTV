@@ -5,7 +5,7 @@
             "id": "hhpanda",
             "name": "HHpanda",
             "version": "1.8.0",
-            "scriptUrl": "https://raw.githubusercontent.com/thuantvt1990/IPTV/refs/heads/main/hhpanda_plugin_V10",
+            "scriptUrl": "https://raw.githubusercontent.com/thuantvt1990/IPTV/refs/heads/main/hhpanda_plugin_V10.js",
             "iconUrl": "https://hhpanda.st/favicon.ico"
         }
     ]
